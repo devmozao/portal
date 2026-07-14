@@ -64,13 +64,7 @@
   "less.validate": false,
   "scss.validate": false,
   "postcss.validate": false,
-  "cssVariables.lookupFiles": [
-    "**/*.css",
-    "**/*.scss",
-    "**/*.sass",
-    "**/*.less",
-    "node_modules/@mantine/core/styles.css"
-  ],
+  "cssVariables.lookupFiles": ["**/*.css", "**/*.scss", "**/*.sass", "**/*.less"],
   "stylelint.ignoreDisables": false,
   "editor.defaultFormatter": "esbenp.prettier-vscode"
 }

@@ -1,6 +1,5 @@
 import { type FC } from 'react'
 
-import { Spinner } from '@/components'
 import { Route, RouterProvider, createBrowserRouter, createRoutesFromElements } from '@/libs'
 
 const RouterStack = createBrowserRouter(
@@ -8,7 +7,7 @@ const RouterStack = createBrowserRouter(
     <>
       <Route
         path="/"
-        hydrateFallbackElement={<Spinner />}
+        hydrateFallbackElement={<div>Loading...</div>}
         lazy={async () => {
           const { Home } = await import('@/pages/Home')
           return {
@@ -19,7 +18,7 @@ const RouterStack = createBrowserRouter(
 
       <Route
         path="*"
-        hydrateFallbackElement={<Spinner />}
+        hydrateFallbackElement={<div>Loading...</div>}
         lazy={async () => {
           const { NotFound } = await import('@/pages/NotFound')
           return {

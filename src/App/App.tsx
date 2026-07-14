@@ -1,11 +1,6 @@
 import { type FC, type JSX, type ReactNode } from 'react'
 
-import {
-  ErrorBoundaryProvider,
-  NotificationProvider,
-  QueryProvider,
-  ThemeProvider,
-} from '@/providers'
+import { ErrorBoundaryProvider, QueryProvider } from '@/providers'
 
 type AppProviderProps = {
   children: ReactNode
@@ -14,11 +9,7 @@ type AppProviderProps = {
 const App: FC<AppProviderProps> = ({ children }): JSX.Element => {
   return (
     <ErrorBoundaryProvider>
-      <ThemeProvider>
-        <NotificationProvider>
-          <QueryProvider>{children}</QueryProvider>
-        </NotificationProvider>
-      </ThemeProvider>
+      <QueryProvider>{children}</QueryProvider>
     </ErrorBoundaryProvider>
   )
 }

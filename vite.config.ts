@@ -35,7 +35,6 @@ export default defineConfig({
       output: {
         manualChunks: {
           'vendor-react': ['react', 'react/jsx-runtime', 'react-dom'],
-          'vendor-mantine': ['@mantine/core', '@mantine/hooks', '@mantine/notifications'],
         },
       },
     },

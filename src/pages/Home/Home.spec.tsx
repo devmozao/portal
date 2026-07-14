@@ -14,7 +14,7 @@ describe('Home Page', () => {
   it('should return 1 when the user click one time at button', async () => {
     renderWithRouter({ element: <Home />, path: '/' })
 
-    const buttonElement = screen.getByRole('button')
+    const buttonElement = screen.getByRole('button', { name: /count is/ })
     expect(screen.queryByText('count is 0')).toBeInTheDocument()
 
     await userEvent.click(buttonElement)
