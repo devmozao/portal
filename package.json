@@ -77,7 +77,7 @@
     "msw": "^2.x",
     "npm-check-updates": "^17.x",
     "prettier": "^3.x",
-    "stylelint": "^16.x",
+    "stylelint": "^17.x",
     "stylelint-config-standard": "^37.x",
     "typescript": "^5.x",
     "vite": "^6.x",
