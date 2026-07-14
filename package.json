@@ -84,7 +84,7 @@
     "vite-bundle-visualizer": "^1.x",
     "vite-plugin-compression2": "^1.x",
     "vite-plugin-qrcode": "^0.x",
-    "vitest": "^3.x"
+    "vitest": "^4.x"
   },
   "msw": {
     "workerDirectory": "public"
