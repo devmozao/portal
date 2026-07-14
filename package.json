@@ -56,7 +56,7 @@
     "zustand": "^5.x"
   },
   "devDependencies": {
-    "@commitlint/cli": "^19.x",
+    "@commitlint/cli": "^21.x",
     "@commitlint/config-conventional": "^19.x",
     "@commitlint/prompt-cli": "^19.x",
     "@commitlint/types": "^19.x",
