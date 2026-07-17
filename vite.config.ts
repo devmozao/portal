@@ -15,11 +15,7 @@ export default defineConfig({
     react(),
     qrcode(),
     compression({
-      algorithm: 'gzip',
-      exclude: [/\.(br)$/, /\.(gz)$/],
-    }),
-    compression({
-      algorithm: 'brotliCompress',
+      algorithms: ['gzip', 'brotliCompress'],
       exclude: [/\.(br)$/, /\.(gz)$/],
     }),
   ],
@@ -33,8 +29,13 @@ export default defineConfig({
     modulePreload: true,
     rollupOptions: {
       output: {
-        manualChunks: {
-          'vendor-react': ['react', 'react/jsx-runtime', 'react-dom'],
+        advancedChunks: {
+          groups: [
+            {
+              name: 'vendor-react',
+              test: /\/node_modules\/(?:react|react-dom)\//,
+            },
+          ],
         },
       },
     },
