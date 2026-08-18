@@ -60,7 +60,7 @@
     "@commitlint/config-conventional": "^21.x",
     "@commitlint/prompt-cli": "^21.x",
     "@commitlint/types": "^21.x",
-    "@testing-library/jest-dom": "^6.x",
+    "@testing-library/jest-dom": "^7.x",
     "@testing-library/react": "^16.x",
     "@testing-library/user-event": "^14.x",
     "@types/bun": "^1.x",
