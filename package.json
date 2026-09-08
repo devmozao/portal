@@ -68,7 +68,7 @@
     "@types/react-dom": "^19.x",
     "@vitejs/plugin-react-swc": "^4.x",
     "@vitest/coverage-v8": "^4.x",
-    "@vitest/ui": "^4.x",
+    "@vitest/ui": "^5.x",
     "c8": "^12.x",
     "eslint": "^9.x",
     "happy-dom": "^20.x",
